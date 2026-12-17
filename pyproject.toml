@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuya-local"
+version = "0.1.0"
+description = "Local LAN client and CLI for listing Tuya devices and reading status/sensor data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "tinytuya>=1.15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+tuya-local = "tuya_local.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tuya_local*"]

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Living Room Smart Plug",
+    "id": "bf0000000000000000plug",
+    "ip": "192.168.1.50",
+    "key": "REPLACE_WITH_16_CHAR_LOCAL_KEY",
+    "version": "3.3",
+    "dps_map": {
+      "1": { "name": "power_switch" },
+      "18": { "name": "current", "unit": "mA", "scale": 1 },
+      "19": { "name": "power", "unit": "W", "scale": 0.1 },
+      "20": { "name": "voltage", "unit": "V", "scale": 0.1 }
+    }
+  },
+  {
+    "name": "Bedroom Temp & Humidity",
+    "id": "bf0000000000000000sens",
+    "ip": "192.168.1.51",
+    "key": "REPLACE_WITH_16_CHAR_LOCAL_KEY",
+    "version": "3.4",
+    "dps_map": {
+      "1": { "name": "temperature", "unit": "°C", "scale": 0.1 },
+      "2": { "name": "humidity", "unit": "%", "scale": 1 },
+      "4": { "name": "battery", "unit": "%", "scale": 1 }
+    }
+  }
+]
